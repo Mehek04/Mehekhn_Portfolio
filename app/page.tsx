@@ -240,150 +240,136 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
 
-            {/* CampusTrack – Intelligent Lost & Found Locator */}
-            <AnimatedCard delay={0.2}>
-              <Card className="h-full border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <CardHeader>
-                  <CardTitle>CampusTrack – Lost & Found Locator</CardTitle>
-                  <CardDescription>Infosys Springboard Internship Project</CardDescription>
-                </CardHeader>
+           {/* CampusTrack – Intelligent Lost & Found Locator */}
+<AnimatedCard delay={0.2}>
+  <Card className="h-full border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
+    <CardHeader>
+      <CardTitle>CampusTrack – Lost & Found Locator</CardTitle>
+      <CardDescription>Infosys Springboard Internship Project</CardDescription>
+    </CardHeader>
 
-                <CardContent>
-                  <div className="aspect-video relative rounded-md overflow-hidden mb-4 bg-gray-100 dark:bg-gray-700 hover:scale-[1.02] transition-transform duration-500">
-                    <Image src="/placeholder.svg" alt="CampusTrack" fill className="object-cover" />
-                  </div>
+    <CardContent>
+      {/* Replace placeholder.svg with your actual image */}
+      <div className="aspect-video relative rounded-md overflow-hidden mb-4 bg-gray-100 dark:bg-gray-700 hover:scale-[1.02] transition-transform duration-500">
+        <Image
+  src="/images/campus.png"
+  alt="CampusTrack"
+  fill
+  className="object-cover"
+/>
+      </div>
 
-                  <p className="text-gray-700 dark:text-gray-300">
-                    A smart campus platform to help students locate lost items using intelligent search,
-                    category-based filtering, and real-time matching between reported and found items.
-                  </p>
+      <p className="text-gray-700 dark:text-gray-300">
+        A smart campus platform to help students locate lost items using intelligent search,
+        category-based filtering, and real-time matching between reported and found items.
+      </p>
 
-                  <div className="flex flex-wrap gap-2 mt-4">
-                    <Badge variant="outline">PHP</Badge>
-                    <Badge variant="outline">MySQL</Badge>
-                    <Badge variant="outline">HTML</Badge>
-                    <Badge variant="outline">CSS</Badge>
-                    <Badge variant="outline">JavaScript</Badge>
-                  </div>
-                </CardContent>
+      <div className="flex flex-wrap gap-2 mt-4">
+        <Badge variant="outline">PHP</Badge>
+        <Badge variant="outline">MySQL</Badge>
+        <Badge variant="outline">HTML</Badge>
+        <Badge variant="outline">CSS</Badge>
+        <Badge variant="outline">JavaScript</Badge>
+      </div>
+    </CardContent>
 
-                <CardFooter>
-                  <Button variant="outline" className="w-full group relative overflow-hidden" disabled>
-                    <ExternalLink className="w-4 h-4 mr-2" />
-                    View Project
-                    <span className="absolute inset-0 bg-purple-600 opacity-0 group-hover:opacity-10 transition-opacity"></span>
-                  </Button>
-                </CardFooter>
-              </Card>
-            </AnimatedCard>
+    {/* Removed the entire CardFooter with View Project */}
+  </Card>
+</AnimatedCard>
 
-            {/* Employee Attendance Management System */}
-            <AnimatedCard delay={0.3}>
-              <Card className="h-full border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <CardHeader>
-                  <CardTitle>Employee Attendance Management System</CardTitle>
-                  <CardDescription>Role-based web application</CardDescription>
-                </CardHeader>
+          {/* Employee Attendance Management System */}
+<AnimatedCard delay={0.3}>
+  <Card className="h-full border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
+    <CardHeader>
+      <CardTitle>Employee Attendance Management System</CardTitle>
+      <CardDescription>Role-based web application</CardDescription>
+    </CardHeader>
 
-                <CardContent>
-                  <div className="aspect-video relative rounded-md overflow-hidden mb-4 bg-gray-100 dark:bg-gray-700 hover:scale-[1.02] transition-transform">
-                    <Image src="/placeholder.svg" alt="Attendance System" fill className="object-cover" />
-                  </div>
+    <CardContent>
+      <div className="aspect-video relative rounded-md overflow-hidden mb-4 bg-gray-100 dark:bg-gray-700 hover:scale-[1.02] transition-transform">
+        <Image src="/images/employee.png" alt="Attendance System" fill className="object-cover" />
+      </div>
 
-                  <p className="text-gray-700 dark:text-gray-300">
-                    Created a complete attendance management system with authentication, daily logs, leave
-                    requests, and admin dashboard with automated reporting.
-                  </p>
+      <p className="text-gray-700 dark:text-gray-300">
+        Created a complete attendance management system with authentication, daily logs, leave
+        requests, and admin dashboard with automated reporting.
+      </p>
 
-                  <div className="flex flex-wrap gap-2 mt-4">
-                    <Badge variant="outline">PHP</Badge>
-                    <Badge variant="outline">MySQL</Badge>
-                    <Badge variant="outline">Bootstrap</Badge>
-                    <Badge variant="outline">Sessions</Badge>
-                  </div>
-                </CardContent>
+      <div className="flex flex-wrap gap-2 mt-4">
+        <Badge variant="outline">PHP</Badge>
+        <Badge variant="outline">MySQL</Badge>
+        <Badge variant="outline">Bootstrap</Badge>
+        <Badge variant="outline">Sessions</Badge>
+      </div>
+    </CardContent>
+  </Card>
+</AnimatedCard>
 
-                <CardFooter>
-                  <Button variant="outline" className="w-full group relative overflow-hidden" disabled>
-                    <ExternalLink className="w-4 h-4 mr-2" />
-                    View Project
-                    <span className="absolute inset-0 bg-purple-600 opacity-0 group-hover:opacity-10 transition-opacity"></span>
-                  </Button>
-                </CardFooter>
-              </Card>
-            </AnimatedCard>
 
-            {/* Food Recipe Management System */}
-            <AnimatedCard delay={0.4}>
-              <Card className="h-full border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <CardHeader>
-                  <CardTitle>Food Recipe Management System</CardTitle>
-                  <CardDescription>Recipe search + CRUD operations</CardDescription>
-                </CardHeader>
 
-                <CardContent>
-                  <div className="aspect-video relative rounded-md overflow-hidden mb-4 bg-gray-100 dark:bg-gray-700 hover:scale-[1.02] transition-transform duration-500">
-                    <Image src="/placeholder.svg" alt="Recipe Project" fill className="object-cover" />
-                  </div>
+{/* Food Recipe Management System */}
+<AnimatedCard delay={0.4}>
+  <Card className="h-full border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
+    <CardHeader>
+      <CardTitle>Food Recipe Management System</CardTitle>
+      <CardDescription>Recipe search + CRUD operations</CardDescription>
+    </CardHeader>
 
-                  <p className="text-gray-700 dark:text-gray-300">
-                    Built a responsive recipe manager to store, search, update, and delete recipes with
-                    category-based filtering and clean UI design.
-                  </p>
+    <CardContent>
+      <div className="aspect-video relative rounded-md overflow-hidden mb-4 bg-gray-100 dark:bg-gray-700 hover:scale-[1.02] transition-transform duration-500">
+        <Image src="/images/food.png" alt="Recipe Project" fill className="object-cover" />
+      </div>
 
-                  <div className="flex flex-wrap gap-2 mt-4">
-                    <Badge variant="outline">PHP</Badge>
-                    <Badge variant="outline">MySQL</Badge>
-                    <Badge variant="outline">HTML</Badge>
-                    <Badge variant="outline">CSS</Badge>
-                  </div>
-                </CardContent>
+      <p className="text-gray-700 dark:text-gray-300">
+        Built a responsive recipe manager to store, search, update, and delete recipes with
+        category-based filtering and clean UI design.
+      </p>
 
-                <CardFooter>
-                  <Button variant="outline" className="w-full relative overflow-hidden group" disabled>
-                    <ExternalLink className="w-4 h-4 mr-2" />
-                    View Project
-                    <span className="absolute inset-0 bg-purple-600 opacity-0 group-hover:opacity-10 transition-opacity"></span>
-                  </Button>
-                </CardFooter>
-              </Card>
-            </AnimatedCard>
+      <div className="flex flex-wrap gap-2 mt-4">
+        <Badge variant="outline">PHP</Badge>
+        <Badge variant="outline">MySQL</Badge>
+        <Badge variant="outline">HTML</Badge>
+        <Badge variant="outline">CSS</Badge>
+      </div>
+    </CardContent>
+  </Card>
+</AnimatedCard>
 
-            {/* Student Result Management System */}
-            <AnimatedCard delay={0.5}>
-              <Card className="h-full border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <CardHeader>
-                  <CardTitle>Student Result Management System</CardTitle>
-                  <CardDescription>Academic marks management portal</CardDescription>
-                </CardHeader>
+           {/* Student Result Management System */}
+<AnimatedCard delay={0.5}>
+  <Card className="h-full border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
+    <CardHeader>
+      <CardTitle>Student Result Management System</CardTitle>
+      <CardDescription>Academic marks management portal</CardDescription>
+    </CardHeader>
 
-                <CardContent>
-                  <div className="aspect-video relative rounded-md overflow-hidden mb-4 bg-gray-100 dark:bg-gray-700 hover:scale-[1.02] transition-transform">
-                    <Image src="/placeholder.svg" alt="MarkWebApp" fill className="object-cover" />
-                  </div>
+    <CardContent>
+      <div className="aspect-video relative rounded-md overflow-hidden mb-4 bg-gray-100 dark:bg-gray-700 hover:scale-[1.02] transition-transform">
+        <Image 
+          src="/images/student.png"   // ← add your generated image here
+          alt="MarkWebApp" 
+          fill 
+          className="object-cover" 
+        />
+      </div>
 
-                  <p className="text-gray-700 dark:text-gray-300">
-                    Developed a system to maintain and update student marks using Java Servlets, JSP, and DAO
-                    pattern with MySQL database integration.
-                  </p>
+      <p className="text-gray-700 dark:text-gray-300">
+        Developed a system to maintain and update student marks using Java Servlets, JSP, and DAO
+        pattern with MySQL database integration.
+      </p>
 
-                  <div className="flex flex-wrap gap-2 mt-4">
-                    <Badge variant="outline">Java</Badge>
-                    <Badge variant="outline">JSP</Badge>
-                    <Badge variant="outline">Servlets</Badge>
-                    <Badge variant="outline">MySQL</Badge>
-                  </div>
-                </CardContent>
+      <div className="flex flex-wrap gap-2 mt-4">
+        <Badge variant="outline">Java</Badge>
+        <Badge variant="outline">JSP</Badge>
+        <Badge variant="outline">Servlets</Badge>
+        <Badge variant="outline">MySQL</Badge>
+      </div>
+    </CardContent>
 
-                <CardFooter>
-                  <Button variant="outline" className="w-full relative overflow-hidden group" disabled>
-                    <ExternalLink className="w-4 h-4 mr-2" />
-                    View Project
-                    <span className="absolute inset-0 bg-purple-600 opacity-0 group-hover:opacity-10 transition-opacity"></span>
-                  </Button>
-                </CardFooter>
-              </Card>
-            </AnimatedCard>
+    {/* Removed CardFooter completely */}
+  </Card>
+</AnimatedCard>
+
 
           </div>
         </div>
