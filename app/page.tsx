@@ -666,23 +666,46 @@ export default function Home() {
         </div>
       </section>
             {/* Contact Section */}
-      <section id="contact" className="py-16 px-4 bg-gray-50 dark:bg-gray-900 relative">
-        <div className="container mx-auto max-w-4xl relative z-10">
+    <section id="contact" className="py-16 px-4 bg-gray-50 dark:bg-gray-900">
+  <div className="container mx-auto max-w-4xl">
 
-          <AnimatedSection>
-            <h2 className="text-3xl font-bold mb-8 text-center">Get in Touch</h2>
-          </AnimatedSection>
+    <h2 className="text-3xl font-bold mb-8 text-center">Get in Touch</h2>
 
-          <p className="text-center text-gray-600 dark:text-gray-400 max-w-2xl mx-auto mb-8">
-            Feel free to reach out for opportunities, collaborations, or any queries. I'm happy to connect!
-          </p>
+    <p className="text-center text-gray-600 dark:text-gray-400 max-w-2xl mx-auto mb-8">
+      Feel free to reach out for opportunities, collaborations, or any queries. I'm happy to connect!
+    </p>
 
-          <div className="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700">
-            <ContactForm />
-          </div>
+    {/* Contact Buttons */}
+    < div className="flex flex-col md:flex-row justify-center items-center gap-6 mt-6">
 
-        </div>
-      </section>
+  <a 
+    href="mailto:mehek896@gmail.com"
+    className="text-purple-600 hover:underline text-lg"
+  >
+    📩 Email Me
+  </a>
+
+  <a 
+    href="https://github.com/Mehek04"
+    target="_blank"
+    className="text-purple-600 hover:underline text-lg"
+  >
+    🐙 GitHub Profile
+  </a>
+
+  <a 
+    href="https://www.linkedin.com/in/mehekhn"
+    target="_blank"
+    className="text-purple-600 hover:underline text-lg"
+  >
+    🔗 LinkedIn
+  </a>
+
+</div>
+
+  </div>
+</section>
+
 
       {/* Footer */}
       <footer className="py-8 px-4 bg-gray-800 dark:bg-gray-950 text-white relative">
